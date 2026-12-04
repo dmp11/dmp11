@@ -27,6 +27,7 @@
 | **Где** | Москва, UTC+3 · работаю удалённо |
 | **Что делаю** | MVP веб-приложений, лендинги, внутренние инструменты, автоматизация |
 | **Как делаю** | AI-ассистенты + продуктовое мышление + ручная проверка кода и сценариев |
+| **Контакты** | Telegram [@dmppf](https://t.me/dmppf) · [pd8@mail.ru](mailto:pd8@mail.ru) |
 | **Статус** | Открыт к фриланс-проектам и интересным коллаборациям |
 
 ## 🧠 Как я понимаю вайб-кодинг
@@ -206,6 +207,8 @@
 
 Если у вас есть идея, задача или проект, который нужно быстро превратить в работающий продукт — напишите.
 
+[![Telegram](https://img.shields.io/badge/Telegram-@dmppf-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/dmppf)
+[![Email](https://img.shields.io/badge/Email-pd8@mail.ru-EA4335?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:pd8@mail.ru)
 [![GitHub](https://img.shields.io/badge/GitHub-dmp11-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dmp11)
 [![Обсудить проект](https://img.shields.io/badge/Обсудить_проект-GitHub_Issues-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dmp11/dmp11/issues/new)
 
